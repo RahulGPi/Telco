@@ -17,6 +17,11 @@ dependencies = [
     "tqdm>=4.66.0",
 ]
 
+[project.optional-dependencies]
+prebuilt = [
+    "chromadb>=1.5.9",
+]
+
 [dependency-groups]
 dev = [
     "pytest>=8.0.0",
