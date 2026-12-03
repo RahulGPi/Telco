@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments & secrets
+.venv/
+.venv
+.env
+.env.*
+
+# Data & artifacts (never commit large corpora or databases)
+data/raw/
+data/processed/
+data/zindi/
+*.db
+*.sqlite
+*.sqlite*
+*.parquet
+*.faiss
